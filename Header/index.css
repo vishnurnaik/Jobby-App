@@ -1,0 +1,57 @@
+/* Header fixes: ensure fixed, set height, and high z-index */
+.nav-header,
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 64px; /* header height used across layout */
+  line-height: 64px;
+  background-color: #202020;
+  z-index: 1000;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.02);
+}
+
+/* Header inner container */
+.nav-content,
+.navbar .nav-left {
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo and links */
+.nav-logo,
+.logo {
+  height: 36px;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.nav-menu,
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link,
+.nav-menu a,
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Logout button */
+.logout-btn {
+  background-color: #6366f1;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}

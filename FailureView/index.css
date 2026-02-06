@@ -1,0 +1,18 @@
+.center-view {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-align: center;
+}
+
+.retry-btn {
+  background-color: #6366f1;
+  border: none;
+  padding: 10px 20px;
+  color: #ffffff;
+  margin-top: 20px;
+  cursor: pointer;
+}

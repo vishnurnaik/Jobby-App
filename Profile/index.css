@@ -1,0 +1,38 @@
+.profile-container {
+  width: 100%;
+  padding: 18px;
+  border-radius: 12px;
+
+  display: flex;
+  gap: 14px;
+  align-items: center;
+
+  background-color: #1f1f1f; /* slight black */
+}
+
+/* image */
+.profile-container img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+}
+
+/* text block */
+.profile-text {
+  display: flex;
+  flex-direction: column;
+}
+
+/* name */
+.profile-text h1 {
+  font-size: 16px;
+  margin: 0;
+  color: #ffffff;
+}
+
+/* role / bio text */
+.profile-text p {
+  font-size: 13px;
+  margin-top: 4px; /* pushes text down */
+  color: #000000; /* black text */
+}
